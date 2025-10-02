@@ -1,0 +1,30 @@
+{
+  "name": "bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:bsc": "CHAIN=bsc node src/bot.js",
+    "start:eth": "CHAIN=eth node src/bot.js",
+    "start:base": "CHAIN=base node src/bot.js",
+    "save:sources": "node src/save-sources.js",
+    "cleanup": "node src/cleanup-pairs.js",
+    "dedupe": "node src/dedupe-sources.js",
+    "dedupe:apply": "node src/dedupe-sources.js --apply",
+    "dedupe:bytecodes": "node src/dedupe-bytecodes.js",
+    "dedupe:bytecodes:apply": "node src/dedupe-bytecodes.js --apply"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.2",
+    "ethers": "^6.15.0",
+    "node-telegram-bot-api": "^0.66.0",
+    "string-similarity-js": "^2.1.4"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}
